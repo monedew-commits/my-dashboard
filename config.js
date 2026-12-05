@@ -1,34 +1,26 @@
-/*
- * 진희의 대시보드 설정.
- * 구조는 AI빌더스랩 수강생 참고용 레퍼런스
- * https://github.com/aihubos/dashboard-reference 를 바탕으로 했어요.
- * modules 순서 = 화면 순서. on:false 면 숨김. size: 'half' | 'full'
- * version 을 올리면 이미 연 브라우저에도 새 배치가 적용돼요. 입력 데이터는 유지돼요.
- */
+/* 교육 운영 설정. 채널 목록은 data/youtube/channels.json 입니다. */
 window.DASHBOARD_CONFIG = {
-  version: 1,
-  title: '진희의 대시보드 · 쇼츠 교육·채널 운영',
   siteName: '진희의 대시보드',
-  tagline: '쇼츠 교육 · 채널 운영',
-  profile: { name: '진희', role: '쇼츠 교육 · 채널 운영' },
-  intro: '<b>(예시)</b>가 붙은 숫자·이름·메모는 가짜 데이터예요. <b>예시 데이터 지우기</b>로 지울 수 있어요. 교육 일정(유튜브 쇼핑 쇼츠 1기)은 실제 수업 정보예요. 직접 입력한 내용은 <b>이 브라우저(localStorage)에만</b> 저장되고 서버로 전송되지 않아요. 다른 기기에서는 상단 <b>백업</b> JSON을 쓰세요. 계좌번호는 적지 마세요.',
-  modules: [
-    { id: 'channels', on: true, size: 'full' },
-    { id: 'pipeline', on: true, size: 'half' },
-    { id: 'education', on: true, size: 'half' },
-    { id: 'students', on: true, size: 'full' },
-    { id: 'clock', on: true, size: 'half' },
-    { id: 'weather', on: true, size: 'full', settings: { place: 'dongtan' } },
-    { id: 'routine', on: true, size: 'half' },
-    { id: 'todo', on: true, size: 'half' },
-    { id: 'calendar', on: true, size: 'full' },
-    { id: 'meetings', on: true, size: 'half' },
-    { id: 'kpi', on: true, size: 'half' },
-    { id: 'projects', on: true, size: 'full' },
-    { id: 'news', on: true, size: 'half', settings: { category: 'general', feed: 'all', count: 6 } },
-    { id: 'memo', on: true, size: 'half' },
-    { id: 'links', on: true, size: 'half' },
-    { id: 'expenses', on: true, size: 'half' },
-    { id: 'pomodoro', on: true, size: 'half' }
-  ]
+  classInfo: {
+    title: '유튜브 쇼핑 쇼츠 1기',
+    when: '매주 월요일 8시~10시',
+    place: '경기 화성시 동탄구 동탄영천로 150 실리콘앨리 B동 1529호',
+    fee: 350000,
+    followStart: '2027-01-05',
+    followEnd: '2027-03-04',
+    followNote: '4주 수업이 끝나면 약 2개월 동안 카카오톡과 줌으로, 수강생 채널이 자리 잡을 때까지 봅니다.',
+    sessions: [
+      { date: '2026-12-14', week: '1주차', title: '채널과 쇼핑 쇼츠 구조', time: '08:00-10:00' },
+      { date: '2026-12-21', week: '2주차', title: '대본과 첫 3초 훅', time: '08:00-10:00' },
+      { date: '2026-12-28', week: '3주차', title: '촬영과 편집', time: '08:00-10:00' },
+      { date: '2027-01-04', week: '4주차', title: '업로드와 성과 보기', time: '08:00-10:00' }
+    ]
+  },
+  prepSeed: {
+    '2026-12-14': ['유튜브 채널이 열려 있는지 확인', '소개할 상품 1개', '스마트폰 충전', '쇼핑 태그 조건을 들을 준비'],
+    '2026-12-21': ['15~35초 대본 초안', '첫 3초 문장 3개', '상품 가격 메모', '참고 쇼츠 링크 1개'],
+    '2026-12-28': ['세로 영상 원본', '자막에 넣을 문장', '조용한 촬영 장소', '창가 또는 조명'],
+    '2027-01-04': ['제목과 태그 초안', '고정 댓글에 넣을 상품 정보', '업로드 후 1시간을 볼 준비', '다음 달 주제 3개']
+  },
+  followSeed: ['2027-01-11', '2027-01-18', '2027-01-25', '2027-02-01', '2027-02-08', '2027-02-15', '2027-02-22', '2027-03-01']
 };
