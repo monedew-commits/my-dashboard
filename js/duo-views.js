@@ -21,7 +21,7 @@
 
   function ring(p) {
     var r = 52, c = 2 * Math.PI * r, off = c * (1 - Math.max(0, Math.min(1, p)));
-    return '<svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="12"/><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '" transform="rotate(-90 60 60)"/></svg>';
+    return '<svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="12"/><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" font-size="26" font-weight="800" fill="#fff" font-family="Jua,Nunito,sans-serif">' + Math.round(p*100) + '%</text></svg>';
   }
   function bar(p, cls, label) {
     return '<div class="bar ' + (cls || '') + '" role="progressbar" aria-label="' + h(label || '진행률') + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + Math.round(p) + '"><i style="width:' + p.toFixed(1) + '%"></i></div>';
