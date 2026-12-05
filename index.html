@@ -4,38 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>진희의 대시보드</title>
-  <meta name="description" content="스킵금지템, 셀럽고수, 유튜브 쇼핑 쇼츠 수업을 나누어 보는 진희의 대시보드.">
-  <meta name="theme-color" content="#131921">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23131921'/%3E%3Crect x='6' y='14' width='20' height='6' fill='%23FFD814'/%3E%3C/svg%3E">
+  <meta name="description" content="진희님의 쇼츠 일정, 수익, 숏지니 교육을 한눈에 보는 대시보드.">
+  <meta name="theme-color" content="#58CC02">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2358CC02'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16'%3E🌱%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/app.css">
 </head>
-<body data-theme="home">
+<body>
   <a class="skip" href="#main">본문으로</a>
   <header class="top">
-    <a class="logo" href="#/home">진희의 <span>대시보드</span></a>
-    <nav id="tabs" class="tabs" aria-label="구역"></nav>
+    <a class="logo" href="#/home">🌱 진희의 대시보드</a>
+    <nav id="tabs" class="tabs" aria-label="메뉴"></nav>
     <div class="tools">
-      <button type="button" class="tool" data-action="export">백업</button>
-      <label class="tool">가져오기<input type="file" accept="application/json,.json" data-action="import" hidden></label>
-      <button type="button" class="tool" data-action="clear">예시 지우기</button>
+      <button type="button" class="btn tiny" data-action="export">백업</button>
+      <label class="btn tiny">가져오기<input type="file" accept="application/json,.json" data-action="import" hidden></label>
+      <button type="button" class="btn tiny ghost" data-action="clear">예시 지우기</button>
     </div>
   </header>
-  <div class="band" id="band"></div>
   <main id="main"></main>
-  <footer class="foot">
-    <span>채널 영상은 유튜브 공개 RSS입니다. 수강생·상품·기획은 이 브라우저(localStorage)에만 저장됩니다.</span>
-    <button type="button" class="tool dark" data-action="restore">예시 다시 넣기</button>
-  </footer>
+  <p class="foot">직접 적은 일정·수익·수강생은 이 브라우저(localStorage)에만 저장됩니다. 스킵금지템 영상은 공개 RSS입니다.</p>
   <div id="toast" role="status"></div>
   <script src="config.js"></script>
-  <script src="js/util.js"></script>
-  <script src="js/store.js"></script>
-  <script src="js/metrics.js"></script>
-  <script src="js/channel-view.js"></script>
-  <script src="js/class-view.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/duo.js"></script>
 </body>
 </html>
